@@ -80,8 +80,8 @@ Drop the files into Augment's **user-rules directory**. Augment loads all `.md` 
 ### 🐧 Linux / macOS
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/augment-rules-karpathy.git
-cd augment-rules-karpathy
+git clone https://github.com/Hessevalentino/Augment-Rules-Karpathy-Extended-for-2026.git
+cd Augment-Rules-Karpathy-Extended-for-2026
 
 mkdir -p ~/.augment/rules
 cp 01-karpathy-core.md 02-augment-modern.md 03-personal-conventions.md ~/.augment/rules/
@@ -98,8 +98,8 @@ ln -s "$(pwd)/03-personal-conventions.md" ~/.augment/rules/
 ### 🪟 Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/augment-rules-karpathy.git
-cd augment-rules-karpathy
+git clone https://github.com/Hessevalentino/Augment-Rules-Karpathy-Extended-for-2026.git
+cd Augment-Rules-Karpathy-Extended-for-2026
 
 New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.augment\rules"
 Copy-Item 01-karpathy-core.md, 02-augment-modern.md, 03-personal-conventions.md `
